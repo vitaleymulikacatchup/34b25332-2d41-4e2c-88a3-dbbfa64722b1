@@ -101,6 +101,8 @@ export default function LandingPage() {
       </div>
       <div id="social-proof" data-section="social-proof">
         <SocialProofOne
+          names={[
+            "TechWave",            "Innovate Solutions",            "GlobalSync",            "CyberNet Security",            "DataFlow Analytics",            "Quantum Computing Group",            "Nexas Tech"]}
           logos={[
             "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_35vmIsFKiMtTSUSBP7nWGRgR0We/a-minimalist-logo-for-a-tech-company-nam-1771596537955-aca5861e.png",            "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_35vmIsFKiMtTSUSBP7nWGRgR0We/a-modern-and-sleek-logo-for-innovate-sol-1771596544951-6966bedf.png",            "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_35vmIsFKiMtTSUSBP7nWGRgR0We/a-geometric-logo-for-globalsync-incorpor-1771596552987-ae3b612d.png",            "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_35vmIsFKiMtTSUSBP7nWGRgR0We/a-strong-secure-looking-logo-for-cyberne-1771596559795-3e8b2235.png",            "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_35vmIsFKiMtTSUSBP7nWGRgR0We/a-dynamic-logo-for-dataflow-analytics-de-1771596566193-1ef771ac.png",            "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_35vmIsFKiMtTSUSBP7nWGRgR0We/a-sophisticated-logo-for-quantum-computi-1771596574346-f5240500.png",            "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_35vmIsFKiMtTSUSBP7nWGRgR0We/a-clean-modern-logo-for-nexas-tech-using-1771596581498-d742bcbb.png"
           ]}
