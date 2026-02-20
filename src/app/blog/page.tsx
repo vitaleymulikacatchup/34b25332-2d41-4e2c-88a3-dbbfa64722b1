@@ -56,7 +56,6 @@ export default function BlogPage() {
                     logoText="InDark"
                     leftLink={{ text: "Privacy Policy", href: "/privacy" }}
                     rightLink={{ text: "Terms of Service", href: "/terms" }}
-                    useInvertedBackground={true}
                 />
             </ReactLenis>
         </ThemeProvider>
